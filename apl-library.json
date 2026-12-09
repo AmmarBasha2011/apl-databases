@@ -1,20 +1,20 @@
 {
-  "name": "databases",
-  "package": "databases",
-  "version": "1.0.0",
-  "title": "مكتبة databases — مكتبة databases للغة APL للغة APL",
-  "description": "مكتبة databases للغة APL. كلمات عربية للغة APL تلف حزمة databases.",
-  "entry": "databases_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "databases"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "databases"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-databases"
+ "name": "databases",
+ "package": "databases",
+ "version": "1.0.0",
+ "title": "مكتبة databases للغة APL",
+ "description": "مكتبة databases للغة APL. كلمات عربية للغة APL تلف حزمة databases.",
+ "entry": "databases_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "databases"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "databases"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-databases"
 }
