@@ -3,7 +3,7 @@
  "package": "databases",
  "version": "1.0.0",
  "title": "مكتبة databases للغة APL",
- "description": "مكتبة databases للغة APL. كلمات عربية للغة APL تلف حزمة databases.",
+ "description": "قواعد بيانات غير متزامنة بأسماء عربية: خلفية MySQL، والاتصال وفصله.",
  "entry": "databases_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
